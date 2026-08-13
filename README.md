@@ -126,3 +126,42 @@ Generated citations are checked against the retrieved section identifiers. Unsup
 Evaluation
 
 The project includes evaluation outputs covering retrieval quality, response grounding, citation behavior, abstention behavior, and error analysis.
+
+See:
+outputs/eval_results.json
+outputs/error_analysis.md
+outputs/sample_qa.md
+
+Running the Project
+```
+
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run the application:
+
+python app.py
+
+Run evaluation:
+
+python evaluate.py
+Design Principle
+
+The system is designed around an evidence boundary:
+
+Retrieval
+    ↓
+Evidence Verification
+    ↓
+Controlled Generation
+    ↓
+Citation Validation
+    ↓
+Grounded Answer / Abstention
+
+```
+
+
+The model is not allowed to substitute outside knowledge when the required information is absent from the provided SOPs.
