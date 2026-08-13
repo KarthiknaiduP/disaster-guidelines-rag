@@ -127,29 +127,10 @@ Evaluation
 
 The project includes evaluation outputs covering retrieval quality, response grounding, citation behavior, abstention behavior, and error analysis.
 
-See:
-outputs/eval_results.json
-outputs/error_analysis.md
-outputs/sample_qa.md
-
-Running the Project
-```
-
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-Run the application:
-
-python app.py
-
-Run evaluation:
-
-python evaluate.py
-Design Principle
 
 The system is designed around an evidence boundary:
+
+```
 
 Retrieval
     ↓
