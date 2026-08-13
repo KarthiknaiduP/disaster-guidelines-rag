@@ -57,6 +57,9 @@ Error analysis for failed queries
 
 
 Project Structure
+
+```
+
 .
 ├── app.py
 ├── evaluate.py
@@ -91,7 +94,8 @@ Project Structure
     ├── sample_qa.md
     └── test_questions.csv
 
-  
+```
+
 Core Pipeline
 1. Document Processing
 
