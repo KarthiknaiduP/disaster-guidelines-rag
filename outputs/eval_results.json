@@ -1,0 +1,457 @@
+{
+  "metrics": {
+    "num_questions": 20,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "answer_accuracy": 0.8,
+    "citation_accuracy": 1.0,
+    "groundedness": 1.0,
+    "abstention_accuracy": 0.8,
+    "hallucination_rate": 0.0
+  },
+  "rows": [
+    {
+      "question_id": "Q001",
+      "question": "When should the district control room be activated?",
+      "should_answer": true,
+      "answer": "[CITATION: [IRP-1]]",
+      "citations": [
+        "IRP-1"
+      ],
+      "retrieved_section_ids": [
+        "IRP-1",
+        "COMMS-4",
+        "FLOOD-1",
+        "HEAT-3",
+        "FLOOD-2"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q002",
+      "question": "What should be done before monsoon to reduce flood risk?",
+      "should_answer": true,
+      "answer": "[FLOOD-2]",
+      "citations": [
+        "FLOOD-2"
+      ],
+      "retrieved_section_ids": [
+        "FLOOD-2",
+        "FLOOD-3",
+        "FLOOD-5",
+        "SHELTER-4",
+        "HEAT-5"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q003",
+      "question": "Who are the priority groups during a heatwave?",
+      "should_answer": true,
+      "answer": "The priority groups during a heatwave are specified in [HEAT-2] as children, elderly persons, outdoor workers, pregnant women, persons with disabilities, people living in tin-roof homes, and people without reliable cooling access.",
+      "citations": [
+        "HEAT-2"
+      ],
+      "retrieved_section_ids": [
+        "HEAT-2",
+        "HEAT-1",
+        "HEAT-4",
+        "IRP-4",
+        "IRP-3"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q004",
+      "question": "What should a cyclone shelter contain?",
+      "should_answer": true,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "CYC-3",
+        "SHELTER-5",
+        "CYC-2",
+        "SHELTER-1",
+        "IRP-3"
+      ],
+      "abstained": true,
+      "abstain_ok": false,
+      "answer_ok": false,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q005",
+      "question": "What information should every public warning include?",
+      "should_answer": true,
+      "answer": "[COMMS-1]",
+      "citations": [
+        "COMMS-1"
+      ],
+      "retrieved_section_ids": [
+        "COMMS-1",
+        "FLOOD-4",
+        "HEAT-3",
+        "HEAT-1",
+        "CYC-3"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q006",
+      "question": "When can a relief shelter be closed?",
+      "should_answer": true,
+      "answer": "This is stated in [SHELTER-5].",
+      "citations": [
+        "SHELTER-5"
+      ],
+      "retrieved_section_ids": [
+        "SHELTER-5",
+        "FLOOD-1",
+        "CYC-2",
+        "CYC-1",
+        "SHELTER-1"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q007",
+      "question": "What is the exact compensation amount for damaged crops?",
+      "should_answer": false,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "CYC-5",
+        "FLOOD-5",
+        "SHELTER-4",
+        "HEAT-2",
+        "SHELTER-2"
+      ],
+      "abstained": true,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q008",
+      "question": "Which private telecom vendor should be used for emergency alerts?",
+      "should_answer": false,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "CYC-4",
+        "IRP-1",
+        "COMMS-1",
+        "COMMS-3",
+        "HEAT-3"
+      ],
+      "abstained": true,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q009",
+      "question": "What factors should be used for resource prioritization?",
+      "should_answer": true,
+      "answer": "[CYC-4] Critical Infrastructure: Power substations, hospitals, telecom towers, ports, and water-supply assets should be checked for wind, surge, and backup power exposure. [IRP-3] Resource Prioritization: Priority should consider severity, vulnerable population, time since last contact, medical need, accessibility, and availability of safe shelter.",
+      "citations": [
+        "CYC-4",
+        "IRP-3"
+      ],
+      "retrieved_section_ids": [
+        "IRP-3",
+        "CYC-4",
+        "SHELTER-4",
+        "SHELTER-3",
+        "FLOOD-3"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q010",
+      "question": "What actions are required during an Orange or Red heat alert?",
+      "should_answer": true,
+      "answer": "These actions are specified in [HEAT-3].",
+      "citations": [
+        "HEAT-3"
+      ],
+      "retrieved_section_ids": [
+        "HEAT-3",
+        "HEAT-1",
+        "IRP-1",
+        "FLOOD-1",
+        "COMMS-1"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q011",
+      "question": "What should fishermen do during a cyclone warning?",
+      "should_answer": true,
+      "answer": "This is specified in the Fisherfolk Advisory: [CYC-3].",
+      "citations": [
+        "CYC-3"
+      ],
+      "retrieved_section_ids": [
+        "CYC-3",
+        "FLOOD-3",
+        "COMMS-1",
+        "HEAT-3",
+        "FLOOD-2"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q012",
+      "question": "What is the mayor's personal phone number?",
+      "should_answer": false,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "FLOOD-4",
+        "COMMS-3",
+        "HEAT-2",
+        "FLOOD-2",
+        "IRP-1"
+      ],
+      "abstained": true,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q013",
+      "question": "What records should shelter managers maintain?",
+      "should_answer": true,
+      "answer": "This is specified in [SHELTER-2].",
+      "citations": [
+        "SHELTER-2"
+      ],
+      "retrieved_section_ids": [
+        "SHELTER-2",
+        "SHELTER-5",
+        "CYC-2",
+        "IRP-3",
+        "SHELTER-1"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q014",
+      "question": "How should rumours be controlled?",
+      "should_answer": true,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "COMMS-4",
+        "IRP-1",
+        "SHELTER-4",
+        "SHELTER-3",
+        "FLOOD-3"
+      ],
+      "abstained": true,
+      "abstain_ok": false,
+      "answer_ok": false,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q015",
+      "question": "What are the evacuation triggers for floods?",
+      "should_answer": true,
+      "answer": "These triggers are explicitly outlined in [FLOOD-3].",
+      "citations": [
+        "FLOOD-3"
+      ],
+      "retrieved_section_ids": [
+        "FLOOD-3",
+        "FLOOD-1",
+        "FLOOD-2",
+        "CYC-3",
+        "IRP-1"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q016",
+      "question": "Which satellite model is approved for landslide prediction?",
+      "should_answer": false,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "CYC-2",
+        "SHELTER-3",
+        "COMMS-2",
+        "CYC-1",
+        "IRP-4"
+      ],
+      "abstained": true,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q017",
+      "question": "What should be logged for major decisions?",
+      "should_answer": true,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "IRP-5",
+        "CYC-4",
+        "CYC-5",
+        "SHELTER-4",
+        "IRP-3"
+      ],
+      "abstained": true,
+      "abstain_ok": false,
+      "answer_ok": false,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q018",
+      "question": "What low-cost measures reduce heat stress?",
+      "should_answer": true,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "HEAT-5",
+        "HEAT-4",
+        "HEAT-1",
+        "HEAT-2",
+        "SHELTER-4"
+      ],
+      "abstained": true,
+      "abstain_ok": false,
+      "answer_ok": false,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q019",
+      "question": "What is the flood return period of Nirmala river?",
+      "should_answer": false,
+      "answer": "Not found in the provided documents.",
+      "citations": [],
+      "retrieved_section_ids": [
+        "FLOOD-5",
+        "SHELTER-5",
+        "FLOOD-3",
+        "CYC-3",
+        "FLOOD-2"
+      ],
+      "abstained": true,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    },
+    {
+      "question_id": "Q020",
+      "question": "What should initial cyclone damage reports separate?",
+      "should_answer": true,
+      "answer": "Citation: [CYC-3]",
+      "citations": [
+        "CYC-3"
+      ],
+      "retrieved_section_ids": [
+        "CYC-5",
+        "CYC-3",
+        "FLOOD-5",
+        "IRP-2",
+        "IRP-1"
+      ],
+      "abstained": false,
+      "abstain_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "hallucination": false,
+      "invalid_citations_removed": []
+    }
+  ]
+}
